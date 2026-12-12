@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ВАНЯ ТВ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="tv-container">
+
+        <div class="tv">
+
+            <div class="tv-top">
+                <span class="tv-brand">VANЯ</span>
+                <span class="tv-model">COLOR TV • 2000</span>
+            </div>
+
+            <div class="tv-middle">
+
+                <div class="screen-frame">
+                    <div class="screen off" id="screen">
+
+                        <div class="screen-noise" id="noise"></div>
+
+                        <div class="screen-content" id="screenContent">
+                        </div>
+
+                        <div class="screen-scanlines"></div>
+                        <div class="screen-glare"></div>
+
+                    </div>
+                </div>
+
+                <aside class="tv-controls">
+
+                    <div class="speaker">
+                        <div class="speaker-lines"></div>
+                    </div>
+
+                    <div class="control-label">УПРАВЛЕНИЕ</div>
+
+                    <button class="tv-button power-button" id="powerButton" title="Питание">
+                        ⏻
+                    </button>
+
+                    <div class="channel-controls">
+                        <button class="tv-button" id="channelUp">CH ▲</button>
+                        <button class="tv-button" id="channelDown">CH ▼</button>
+                    </div>
+
+                    <button class="tv-button menu-button" id="menuButton">
+                        MENU
+                    </button>
+
+                    <div class="tv-indicator">
+                        <span class="indicator-light" id="indicator"></span>
+                        <span>POWER</span>
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <div class="tv-bottom">
+                <span>STEREO SOUND</span>
+                <span>REMOTE CONTROL</span>
+                <span>MADE IN 2000s</span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
